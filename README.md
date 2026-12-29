@@ -9,9 +9,9 @@
 ### Selected Hardware & Robotics Builds
 - [**fsae-bspd-pcb**](https://github.com/adityarajdawar/fsae-bspd-pcb) — Brake System Plausibility Device PCB for Formula Student (EV & CV)
 - [**fsae-tsal-student**](https://github.com/adityarajdawar/fsae-tsal-student) — Tractive System Active Light (red & green boards) for Formula Student EV
+- [**digital-stopwatch-555-cd4026**](https://github.com/adityarajdawar/digital-stopwatch-555-cd4026) — 00–99 discrete digital stopwatch PCB (NE555P + CD4026BE, manually etched)
 - [**line-following-robot**](https://github.com/adityarajdawar/line-following-robot) — Arduino Uno 5-IR sensor line follower with L298N
 - [**obstacle-avoiding-robot**](https://github.com/adityarajdawar/obstacle-avoiding-robot) — Arduino Uno ultrasonic (HC-SR04 + SG90 servo) autonomous rover
-- **0–99 Counter PCB** — Custom digital logic board (manual single-layer PCB etching)
 
 ### Tech Stack & Tools
 - **Languages:** C, C++, Verilog, Python
