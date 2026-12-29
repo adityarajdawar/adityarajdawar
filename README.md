@@ -7,14 +7,16 @@
 - 🎥 Launching a hands-on engineering **YouTube series** documenting hardware builds
 
 ### Selected Hardware & Robotics Builds
-- **FSAE BSPD Board** — Brake System Plausibility Device PCB for Formula Student
+- [**fsae-bspd-pcb**](https://github.com/adityarajdawar/fsae-bspd-pcb) — Brake System Plausibility Device PCB for Formula Student (EV & CV)
+- [**fsae-tsal-student**](https://github.com/adityarajdawar/fsae-tsal-student) — Tractive System Active Light (red & green boards) for Formula Student EV
+- [**line-following-robot**](https://github.com/adityarajdawar/line-following-robot) — Arduino Uno 5-IR sensor line follower with L298N
+- [**obstacle-avoiding-robot**](https://github.com/adityarajdawar/obstacle-avoiding-robot) — Arduino Uno ultrasonic (HC-SR04 + SG90 servo) autonomous rover
 - **0–99 Counter PCB** — Custom digital logic board (manual single-layer PCB etching)
-- **Dynamic Robotics Projects** — Embedded control and hardware integration
 
 ### Tech Stack & Tools
 - **Languages:** C, C++, Verilog, Python
-- **MCUs & Hardware:** STM32 (STM32F405), ESP32, Digital Logic & PCB Fabrication
-- **EDA & Dev Tools:** KiCad, Xilinx ISE / Vivado, Git
+- **MCUs & Hardware:** STM32 (STM32F405), ESP32, Arduino, Digital Logic & PCB Fabrication
+- **EDA & Dev Tools:** KiCad, Xilinx ISE / Vivado, SKiDL, Git
 
 ### GitHub Stats
 ![Adityaraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityarajdawar&show_icons=true&theme=tokyonight)
