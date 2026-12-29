@@ -3,7 +3,7 @@
 2nd-year **Electronics & Communication Engineering (ECE)** undergrad at **SGSITS Indore**, focused on **embedded systems, hardware/PCB design, and FPGA development**.
 
 ### Currently Working On
-- 🚁 Designing a **custom 4-layer STM32F405 drone flight controller PCB** in KiCad
+- 🚁 [**stm32f405-flight-controller**](https://github.com/adityarajdawar/stm32f405-flight-controller) — Custom 4-layer **STM32F405RGT6** quadcopter flight controller PCB (KiCad 10) & custom CAD airframe
 - 🎥 Launching a hands-on engineering **YouTube series** documenting hardware builds
 
 ### Selected Hardware & Robotics Builds
