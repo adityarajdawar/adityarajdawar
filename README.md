@@ -16,7 +16,7 @@
 ### Tech Stack & Tools
 - **Languages:** C, C++, Verilog, Python
 - **MCUs & Hardware:** STM32 (STM32F405), ESP32, Arduino, Digital Logic & PCB Fabrication
-- **EDA & Dev Tools:** KiCad, Xilinx ISE / Vivado, SKiDL, Git
+- **EDA & Dev Tools:** KiCad, Xilinx ISE / Vivado, Git
 
 ### GitHub Stats
 ![Adityaraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityarajdawar&show_icons=true&theme=tokyonight)
